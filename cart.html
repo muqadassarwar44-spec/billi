@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Bag | BILLE Cosmetics</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="logo" aria-label="BILLE Cosmetics home"><img src="assets/logo.svg" alt="BILLE Cosmetics"></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="index.html#our-story">Our Story</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-icon" id="userNav">Sign in</a>
+        <a href="cart.html" class="nav-icon" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+          Bag <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+  <section class="cart-page">
+    <div class="container">
+      <div class="section-title"><span class="eyebrow">Almost yours</span><h1>Your shopping bag</h1></div>
+      <div class="cart-layout">
+        <div class="cart-items" id="cartItems"><p>Your bag is empty.</p></div>
+        <div class="cart-summary">
+          <h3>Order Summary</h3>
+          <div class="summary-row total"><span>Total</span><span class="total-price" id="total">$0.00</span></div>
+          <button type="button" class="btn btn-primary checkout-btn" onclick="window.location.href='checkout.html'">Continue to checkout</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer"><div class="container"><p>&copy; 2026 BILLE Cosmetics. All rights reserved.</p></div></footer>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

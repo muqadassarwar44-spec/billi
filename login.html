@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | BILLE Cosmetics</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-container">
+      <a href="index.html" class="auth-logo" aria-label="BILLE Cosmetics home"><img src="assets/logo.svg" alt="BILLE Cosmetics"></a>
+      <h2>Welcome back</h2>
+      <form id="loginForm">
+        <div class="form-group"><label for="loginEmail">Email address</label><input type="email" id="loginEmail" autocomplete="email" required></div>
+        <div class="form-group"><label for="loginPassword">Password</label><input type="password" id="loginPassword" autocomplete="current-password" required></div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Login</button>
+      </form>
+      <div class="form-footer"><p>New to BILLE? <a href="register.html">Create an account</a></p><p><a href="index.html">Continue shopping</a></p></div>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

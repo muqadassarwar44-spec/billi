@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#faf7f2">
+  <title>Shop the Collection | BILLE Cosmetics</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="index.html" class="logo" aria-label="BILLE Cosmetics home"><img src="assets/logo.svg" alt="BILLE Cosmetics"></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" aria-current="page">Shop</a></li>
+        <li><a href="index.html#our-story">Our Story</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-icon" id="userNav">Sign in</a>
+        <a href="cart.html" class="nav-icon" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+          Bag <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+  <main class="shop-page">
+    <div class="container">
+      <div class="section-title">
+        <span class="eyebrow">Good things, picked for you</span>
+        <h1>Shop the collection</h1>
+        <p>Thoughtful beauty essentials for your everyday routine.</p>
+      </div>
+      <div class="products-grid" id="shopProducts"><div class="spinner" role="status" aria-label="Loading products"></div></div>
+    </div>
+  </main>
+  <footer class="footer"><div class="container"><p>&copy; 2026 BILLE Cosmetics. All rights reserved.</p></div></footer>
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>
